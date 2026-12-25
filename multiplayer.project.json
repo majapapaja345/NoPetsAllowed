@@ -1,0 +1,21 @@
+{
+  "name": "NoPetsAllowed-TwoClients",
+  "tree": {
+    "$path": "default.project.json",
+    "ReplicatedFirst": {
+      "$className": "ReplicatedFirst",
+      "TwoClientsClient": { "$path": "tests/TwoClients.client.luau" }
+    },
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "Note": { "$className": "StringValue", "$properties": { "Value": "Test build. Not the game." } }
+    },
+    "TestService": {
+      "$className": "TestService",
+      "TwoClientsServer": {
+        "$path": "tests/TwoClients.server.luau",
+        "$properties": { "RunContext": "Server" }
+      }
+    }
+  }
+}

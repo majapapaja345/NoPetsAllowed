@@ -1,0 +1,37 @@
+{
+  "name": "NoPetsAllowed-Experiment",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": { "$path": "src/shared" }
+    },
+    "ServerScriptService": {
+      "Experiment": {
+        "$className": "Folder",
+        "Build": { "$path": "src/server/Build.luau" },
+        "GuardModel": { "$path": "src/server/GuardModel.luau" },
+        "VisionExperiment": { "$path": "tests/VisionExperiment.server.luau" }
+      }
+    },
+    "Workspace": {
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Color": [0.75, 0.68, 0.6],
+          "Material": "Concrete",
+          "TopSurface": "Smooth",
+          "CFrame": [0, -1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+          "Size": [200, 2, 200]
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": { "Anchored": true, "Neutral": true, "Duration": 0, "CFrame": [60, 0.5, 60, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Size": [6, 1, 6] }
+      }
+    },
+    "Lighting": {
+      "$properties": { "ClockTime": 14, "Brightness": 2 }
+    }
+  }
+}
